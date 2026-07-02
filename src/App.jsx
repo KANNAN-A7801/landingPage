@@ -9,6 +9,8 @@ import Connect from './components/connect/Connect';
 import ContactNav from './components/contactnav/ContactNav';
 import ConnectPage from './components/ConnectPage/ConnectPage';
 import AboutPage from './components/AboutPage/AboutPage';
+import PrivacyPolicy from './components/PrivacyPolicy/PrivacyPolicy';
+import TermsConditions from './components/TermsConditions/TermsConditions';
 
 function App() {
   return (
@@ -30,6 +32,8 @@ function App() {
           <Route path="/connect" element={<Connect />} />
           {/* <Route path="/connect" element={<ConnectPage />} /> */}
           <Route path="/contactnav" element={<ContactNav />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-conditions" element={<TermsConditions />} />
         </Routes>
       </div>
     </>
